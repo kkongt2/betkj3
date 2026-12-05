@@ -4,9 +4,9 @@
   "version": "user-weighted-seoul-pace21-v1",
   "policyVersion": "betkj3-configurable-anchor-v3",
   "generatedAt": "2026-10-14T01:21:57.016Z",
-  "sourceRaces": 4074,
+  "sourceRaces": 4085,
   "from": "20240101",
-  "to": "20261129",
+  "to": "20261205",
   "minimumCoverageRatio": 0.4,
   "search": {
     "weightCandidates": 17832,
@@ -706,7 +706,7 @@
     {
       "from": "20261001",
       "to": "20270101",
-      "through": "20261129",
+      "through": "20261205",
       "partial": true,
       "months": 36,
       "trainFrom": "20231001",
@@ -757,31 +757,31 @@
         "payoutTotal": 375.19999999999993
       },
       "selected": {
-        "total": 201,
-        "evaluated": 201,
-        "hits": 35,
+        "total": 212,
+        "evaluated": 212,
+        "hits": 36,
         "excluded": 0,
-        "paidHits": 35,
-        "payoutTotal": 178.5
+        "paidHits": 36,
+        "payoutTotal": 180.4
       }
     }
   ],
   "selected": {
     "all": {
-      "total": 3034,
-      "evaluated": 2998,
-      "hits": 290,
+      "total": 3045,
+      "evaluated": 3009,
+      "hits": 291,
       "excluded": 36,
-      "paidHits": 290,
-      "payoutTotal": 2100.6
+      "paidHits": 291,
+      "payoutTotal": 2102.5
     },
     "metrics": {
-      "rate": 0.09673115410273515,
-      "average": 7.243448275862069,
-      "product": 0.7006671114076051
+      "rate": 0.0967098703888335,
+      "average": 7.225085910652921,
+      "product": 0.698737121967431
     },
     "maxDrawdown": 933.5999999999998,
-    "netUnits": -897.4000000000001
+    "netUnits": -906.5
   },
   "recordComparison": [
     {
@@ -915,17 +915,17 @@
     "months": 36,
     "retrospective": {
       "all": {
-        "total": 4074,
-        "evaluated": 4073,
-        "hits": 637,
+        "total": 4085,
+        "evaluated": 4084,
+        "hits": 638,
         "excluded": 1,
-        "paidHits": 637,
-        "payoutTotal": 3265.8000000000006
+        "paidHits": 638,
+        "payoutTotal": 3267.7000000000007
       },
       "metrics": {
-        "rate": 0.15639577706849989,
-        "average": 5.126844583987442,
-        "product": 0.8018168426221459
+        "rate": 0.15621939275220373,
+        "average": 5.121786833855801,
+        "product": 0.8001224289911854
       }
     }
   },
@@ -936,6 +936,6 @@
     "qpl-history-years/2026.json": "7665f8980ed30b8a062d0dc547b3a8718e06f1fe63e3a0d1bf507f81b46064d3"
   },
   "note": "서울 경주만 사용하여 각 분기 직전 3개월로 가중치·학습기간·기록 방식을 선택하고 다음 분기를 평가했습니다. 후보 선정 시 과거 각 분기의 60% 이상에서 두 순위를 비교할 자료가 있는 범위를 사용해 여유를 두며, 실제 평가에서는 각 분기 전체 서울 경주의 40% 이상 조건을 확인합니다. 과거 자료는 이전 실험에도 사용됐으므로 완전히 새로운 독립 검증은 아닙니다. 연승확률 분석 순위 기준 사후 재계산입니다. 지급배당은 성과 계산에만 사용합니다. 진행 중 분기는 확보된 날짜까지만 집계합니다. 현재 선택 조합의 전체 과거 재계산과 분기별 고정 조합 성적은 서로 다릅니다.",
-  "refreshedAt": "2026-12-05T07:31:16.493Z",
+  "refreshedAt": "2026-12-05T16:38:14.993Z",
   "recordComparisonNote": "기록 방식별 비교는 최초 탐색 당시 자료 기준이며, 선택 조합 성적은 현재 자료로 재계산합니다."
 }
