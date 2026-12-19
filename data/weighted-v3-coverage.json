@@ -18,7 +18,7 @@
     "jockey": 42911,
     "trainer": 42931,
     "burden": 22772,
-    "body": 15889,
+    "body": 15935,
     "interval": 32955,
     "speed": 38739,
     "margin": 40276,
@@ -34,7 +34,7 @@
     "trainer_form": 41340,
     "early_speed": 40274,
     "late_kick": 40276,
-    "pace_fit": 38287,
+    "pace_fit": 38285,
     "jockey_upgrade": 39439
   },
   "observedCoverage": {
@@ -46,7 +46,7 @@
     "jockey": 42911,
     "trainer": 42931,
     "burden": 22772,
-    "body": 15889,
+    "body": 15935,
     "interval": 32955,
     "speed": 38739,
     "margin": 40276,
@@ -62,7 +62,7 @@
     "trainer_form": 41340,
     "early_speed": 40274,
     "late_kick": 40276,
-    "pace_fit": 38287,
+    "pace_fit": 38285,
     "jockey_upgrade": 39439
   },
   "fallbackCoverage": {
@@ -74,7 +74,7 @@
     "jockey": 93,
     "trainer": 73,
     "burden": 20232,
-    "body": 27115,
+    "body": 27069,
     "interval": 10049,
     "speed": 4265,
     "margin": 2728,
@@ -90,7 +90,7 @@
     "trainer_form": 1664,
     "early_speed": 2730,
     "late_kick": 2728,
-    "pace_fit": 4717,
+    "pace_fit": 4719,
     "jockey_upgrade": 3565
   },
   "coverageDefinition": "coverage includes populated defaults; observedCoverage requires feature-specific prior observations and eligibility conditions",
