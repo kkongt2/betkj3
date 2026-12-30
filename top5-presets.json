@@ -81,12 +81,12 @@
       }
     ]
   },
-  "generatedAt": "2026-12-30T14:01:54+09:00",
+  "generatedAt": "2026-12-30T21:45:33+09:00",
   "from": "20230107",
-  "to": "20261227",
-  "sourceRaces": 4159,
+  "to": "20270103",
+  "sourceRaces": 4180,
   "minimumCoverageRatio": 0.4,
-  "minimumEvaluated": 1664,
+  "minimumEvaluated": 1672,
   "presets": [
     {
       "rank": 1,
@@ -127,10 +127,10 @@
         "max": 8
       },
       "all": {
-        "total": 4159,
+        "total": 4180,
         "evaluated": 4158,
         "hits": 858,
-        "excluded": 1,
+        "excluded": 22,
         "paidHits": 858,
         "payoutTotal": 3215.6000000000017
       },
@@ -166,6 +166,14 @@
           "excluded": 0,
           "paidHits": 230,
           "payoutTotal": 859.2000000000002
+        },
+        "2027": {
+          "total": 21,
+          "evaluated": 0,
+          "hits": 0,
+          "excluded": 21,
+          "paidHits": 0,
+          "payoutTotal": 0
         }
       },
       "metrics": {
@@ -222,7 +230,7 @@
           }
         ]
       },
-      "coverage": 0.9997595575859581
+      "coverage": 0.9947368421052631
     }
   ],
   "note": "기존 프리셋의 삭제 지표 가중치를 이관하고 새 그룹 상한으로 조정한 뒤 2023년 이후 자료로 성적을 재계산했습니다. 2022년은 전적 참조와 척도 설정에만 사용하며 2021년은 제외합니다. 새 지표는 이관 시 0%에서 시작하며 그룹 상한 조정 과정에서 배분될 수 있습니다. 재탐색 결과가 아닙니다."
