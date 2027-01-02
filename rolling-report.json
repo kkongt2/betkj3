@@ -3,13 +3,13 @@
   "scope": "seoul",
   "version": "user-weighted-seoul-pace21-v1",
   "policyVersion": "betkj3-configurable-anchor-v3",
-  "generatedAt": "2026-10-14T01:21:57.016Z",
-  "sourceRaces": 4159,
+  "generatedAt": "2027-01-02T17:09:34.060Z",
+  "sourceRaces": 4171,
   "from": "20240101",
-  "to": "20261227",
+  "to": "20270102",
   "minimumCoverageRatio": 0.4,
   "search": {
-    "weightCandidates": 17832,
+    "weightCandidates": 19442,
     "windows": [
       24,
       36
@@ -707,7 +707,7 @@
       "from": "20261001",
       "to": "20270101",
       "through": "20261227",
-      "partial": true,
+      "partial": false,
       "months": 36,
       "trainFrom": "20231001",
       "trainThrough": "20260628",
@@ -764,178 +764,239 @@
         "paidHits": 45,
         "payoutTotal": 272.6
       }
+    },
+    {
+      "from": "20270101",
+      "to": "20270401",
+      "through": "20270102",
+      "partial": true,
+      "months": 36,
+      "trainFrom": "20240101",
+      "trainThrough": "20260920",
+      "validationFrom": "20261001",
+      "validationThrough": "20261227",
+      "style": "기록 전체 혼합",
+      "settings": {
+        "anchorRank": 1,
+        "modelMode": "custom",
+        "weights": [
+          0,
+          0,
+          5,
+          1,
+          0,
+          3,
+          12,
+          1,
+          0,
+          10,
+          3,
+          6,
+          3,
+          9,
+          3,
+          6,
+          0,
+          1,
+          10,
+          0,
+          0,
+          0,
+          8,
+          16,
+          0,
+          3
+        ],
+        "min": 5,
+        "max": 10
+      },
+      "selection": {
+        "total": 286,
+        "evaluated": 286,
+        "hits": 39,
+        "excluded": 0,
+        "paidHits": 39,
+        "payoutTotal": 329.7000000000001
+      },
+      "selected": {
+        "total": 12,
+        "evaluated": 12,
+        "hits": 4,
+        "excluded": 0,
+        "paidHits": 4,
+        "payoutTotal": 27.299999999999997
+      }
     }
   ],
   "selected": {
     "all": {
-      "total": 3119,
-      "evaluated": 3083,
-      "hits": 300,
+      "total": 3131,
+      "evaluated": 3095,
+      "hits": 304,
       "excluded": 36,
-      "paidHits": 300,
-      "payoutTotal": 2194.7
+      "paidHits": 304,
+      "payoutTotal": 2222
     },
     "metrics": {
-      "rate": 0.09730781706130393,
-      "average": 7.315666666666666,
-      "product": 0.711871553681479
+      "rate": 0.09822294022617124,
+      "average": 7.309210526315789,
+      "product": 0.7179321486268174
     },
     "maxDrawdown": 933.5999999999998,
-    "netUnits": -888.3000000000002
+    "netUnits": -873
   },
   "recordComparison": [
     {
       "label": "평균 기록",
       "all": {
-        "total": 2884,
-        "evaluated": 2843,
-        "hits": 301,
+        "total": 3131,
+        "evaluated": 3090,
+        "hits": 339,
         "excluded": 41,
-        "paidHits": 301,
-        "payoutTotal": 2379.3
+        "paidHits": 339,
+        "payoutTotal": 2622.6
       },
       "metrics": {
-        "rate": 0.10587407667956385,
-        "average": 7.904651162790699,
-        "product": 0.8368976433345059
+        "rate": 0.10970873786407767,
+        "average": 7.7362831858407075,
+        "product": 0.8487378640776698
       },
       "maxDrawdown": 653.0000000000002,
-      "netUnits": -463.6999999999998
+      "netUnits": -467.4000000000001
     },
     {
       "label": "중앙값",
       "all": {
-        "total": 2884,
-        "evaluated": 2874,
-        "hits": 284,
+        "total": 3131,
+        "evaluated": 3121,
+        "hits": 313,
         "excluded": 10,
-        "paidHits": 284,
-        "payoutTotal": 1922.1000000000004
+        "paidHits": 313,
+        "payoutTotal": 2181.2000000000003
       },
       "metrics": {
-        "rate": 0.09881697981906751,
-        "average": 6.767957746478874,
-        "product": 0.6687891440501045
+        "rate": 0.10028836911246396,
+        "average": 6.968690095846647,
+        "product": 0.6988785645626403
       },
-      "maxDrawdown": 976.1000000000003,
-      "netUnits": -951.8999999999996
+      "maxDrawdown": 1010.2,
+      "netUnits": -939.7999999999997
     },
     {
       "label": "최고 기록",
       "all": {
-        "total": 2884,
-        "evaluated": 2844,
-        "hits": 326,
+        "total": 3131,
+        "evaluated": 3091,
+        "hits": 377,
         "excluded": 40,
-        "paidHits": 326,
-        "payoutTotal": 2400
+        "paidHits": 377,
+        "payoutTotal": 2601.7
       },
       "metrics": {
-        "rate": 0.11462728551336146,
-        "average": 7.361963190184049,
-        "product": 0.8438818565400844
+        "rate": 0.1219670009705597,
+        "average": 6.901061007957559,
+        "product": 0.8417017146554513
       },
       "maxDrawdown": 550.3000000000003,
-      "netUnits": -444
+      "netUnits": -489.3000000000002
     },
     {
       "label": "평균+변동성",
       "all": {
-        "total": 2884,
-        "evaluated": 2796,
-        "hits": 238,
-        "excluded": 88,
-        "paidHits": 238,
-        "payoutTotal": 1878.0999999999997
+        "total": 3131,
+        "evaluated": 3024,
+        "hits": 255,
+        "excluded": 107,
+        "paidHits": 255,
+        "payoutTotal": 2039.6999999999998
       },
       "metrics": {
-        "rate": 0.08512160228898426,
-        "average": 7.891176470588234,
-        "product": 0.6717095851216022
+        "rate": 0.08432539682539683,
+        "average": 7.998823529411764,
+        "product": 0.6745039682539682
       },
-      "maxDrawdown": 939.8000000000004,
-      "netUnits": -917.9000000000003
+      "maxDrawdown": 989.0000000000007,
+      "netUnits": -984.3000000000002
     },
     {
       "label": "기록 전체 혼합",
       "all": {
-        "total": 2884,
-        "evaluated": 2838,
-        "hits": 271,
-        "excluded": 46,
-        "paidHits": 271,
-        "payoutTotal": 1693.3000000000002
+        "total": 3131,
+        "evaluated": 3066,
+        "hits": 284,
+        "excluded": 65,
+        "paidHits": 284,
+        "payoutTotal": 1791.0000000000002
       },
       "metrics": {
-        "rate": 0.09548978153629316,
-        "average": 6.248339483394835,
-        "product": 0.5966525722339676
+        "rate": 0.09262883235485975,
+        "average": 6.306338028169015,
+        "product": 0.5841487279843445
       },
-      "maxDrawdown": 1150.7000000000007,
-      "netUnits": -1144.6999999999998
+      "maxDrawdown": 1296.3000000000009,
+      "netUnits": -1274.9999999999998
     }
   ],
   "live": {
-    "forQuarter": "20261001",
+    "forQuarter": "20270101",
     "settings": {
       "anchorRank": 1,
       "modelMode": "custom",
       "weights": [
         0,
         0,
-        0,
-        7,
         5,
-        4,
-        3,
-        2,
+        1,
         0,
         3,
-        0,
-        0,
-        23,
-        0,
-        0,
-        0,
-        0,
-        0,
-        2,
-        0,
-        0,
-        2,
-        47,
+        12,
         1,
+        0,
+        10,
+        3,
+        6,
+        3,
+        9,
+        3,
+        6,
+        0,
         1,
-        0
+        10,
+        0,
+        0,
+        0,
+        8,
+        16,
+        0,
+        3
       ],
-      "min": 2,
+      "min": 5,
       "max": 10
     },
-    "style": "평균 기록",
+    "style": "기록 전체 혼합",
     "months": 36,
     "retrospective": {
       "all": {
-        "total": 4159,
-        "evaluated": 4158,
-        "hits": 647,
+        "total": 4171,
+        "evaluated": 4170,
+        "hits": 585,
         "excluded": 1,
-        "paidHits": 647,
-        "payoutTotal": 3359.9000000000005
+        "paidHits": 585,
+        "payoutTotal": 3288.5999999999995
       },
       "metrics": {
-        "rate": 0.1556036556036556,
-        "average": 5.19304482225657,
-        "product": 0.8080567580567583
+        "rate": 0.14028776978417265,
+        "average": 5.621538461538461,
+        "product": 0.7886330935251797
       }
     }
   },
   "sourceSha256": {
-    "qpl-history-years/2023.json": "72480915086edcde069b8e7f1ca2d16cb91dc1e9b8b874970bb332a5239599c3",
-    "qpl-history-years/2024.json": "422211d81b1f46af4d4f956b97f38a6ba43b0df58f788a850c01cc7948677ecf",
-    "qpl-history-years/2025.json": "ff70b195ea47b9bd0db8daaa6dac28885cd13b775e1ef244c458d9a339fd385e",
-    "qpl-history-years/2026.json": "7665f8980ed30b8a062d0dc547b3a8718e06f1fe63e3a0d1bf507f81b46064d3"
+    "qpl-history-years/2023.json": "398ba04157b24021dccb3bc656e2c2796b9c166a6d92458310de281151b36ab6",
+    "qpl-history-years/2024.json": "1ee7c29005dc174359c18629b0a7ce451fa79c848446d6af48e4e11006cee3d6",
+    "qpl-history-years/2025.json": "5e48b303cd09abaa979a54c506e744b81087dd02ff0c0643e420b27cc681bac0",
+    "qpl-history-years/2026.json": "a01dda6fb621b003b284c3947fbed464ded79805603ba6628f72c7c7003ac4fe",
+    "qpl-history-years/2027.json": "f1e9d38ce072b6a58909aff64625ee20c678ef14c75d5059f414bd58c6801095"
   },
-  "note": "서울 경주만 사용하여 각 분기 직전 3개월로 가중치·학습기간·기록 방식을 선택하고 다음 분기를 평가했습니다. 후보 선정 시 과거 각 분기의 60% 이상에서 두 순위를 비교할 자료가 있는 범위를 사용해 여유를 두며, 실제 평가에서는 각 분기 전체 서울 경주의 40% 이상 조건을 확인합니다. 과거 자료는 이전 실험에도 사용됐으므로 완전히 새로운 독립 검증은 아닙니다. 연승확률 분석 순위 기준 사후 재계산입니다. 지급배당은 성과 계산에만 사용합니다. 진행 중 분기는 확보된 날짜까지만 집계합니다. 현재 선택 조합의 전체 과거 재계산과 분기별 고정 조합 성적은 서로 다릅니다.",
-  "refreshedAt": "2027-01-02T10:41:24.358Z",
-  "recordComparisonNote": "기록 방식별 비교는 최초 탐색 당시 자료 기준이며, 선택 조합 성적은 현재 자료로 재계산합니다."
+  "note": "서울 경주만 사용하여 각 분기 직전 3개월로 가중치·학습기간·기록 방식을 선택하고 다음 분기를 평가했습니다. 후보 선정 시 과거 각 분기의 60% 이상에서 두 순위를 비교할 자료가 있는 범위를 사용해 여유를 두며, 실제 평가에서는 각 분기 전체 서울 경주의 40% 이상 조건을 확인합니다. 과거 자료는 이전 실험에도 사용됐으므로 완전히 새로운 독립 검증은 아닙니다. 연승확률 분석 순위 기준 사후 재계산입니다. 지급배당은 성과 계산에만 사용합니다. 진행 중 분기는 확보된 날짜까지만 집계합니다. 현재 선택 조합의 전체 과거 재계산과 분기별 고정 조합 성적은 서로 다릅니다."
 }
